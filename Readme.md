@@ -1,0 +1,1 @@
+# Handwriting Recognizer web application developed with Angular for the frontend and AWS Lambda for serverless backend processing.
